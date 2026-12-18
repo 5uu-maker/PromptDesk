@@ -1,0 +1,32 @@
+QWidget { font: 14px "Microsoft YaHei UI"; color:#202c30; background:transparent; }
+QDialog,QWidget#main,QMenu,QComboBox QAbstractItemView { background:white; }
+QWidget#rail { background:#f8f8f6; border-right:1px solid #e1e6e4; }
+QWidget#top { border-bottom:1px solid #e3e8e6; }
+QWidget#center { border-right:1px solid #e3e8e6; }
+QWidget#divider { background:#e3e8e6; max-height:1px; min-height:1px; }
+QLabel#brand { font: bold 22px "Segoe UI"; }
+QLabel#h1 { font-size:24px;font-weight:bold; }
+QLabel#h2 { font-size:17px;font-weight:bold; }
+QLabel#muted {font-size:13px;color:#647276;}
+QLabel#tag {font-size:13px;color:#226e60;background:#e6f5ef;border-radius:11px;padding:3px 10px;}
+QPushButton {background:#fff;border:1px solid #d8dfdf;border-radius:7px;padding:8px 13px;font-weight:500;}
+QPushButton:hover {background:#f0f6f4;border-color:#93bcb5;}
+QPushButton:pressed {background:#dceee9;}
+QPushButton#primary {background:#006c5b;border-color:#006c5b;color:white;padding:9px 16px;font-weight:bold;}
+QPushButton#primary:hover {background:#005647;}
+QPushButton#flat,QPushButton#nav { background:transparent; border:0; text-align:left; padding:9px; }
+QPushButton#flat:hover,QPushButton#nav:hover { background:#e9eeeb; }
+QPushButton#nav:checked {background:#dbf0e8;color:#025c50;font-weight:bold;}
+QPushButton#danger:hover {color:#ac433c;background:#fff0ee;border-color:#ebb7b2;}
+QLineEdit,QComboBox,QPlainTextEdit#input {border-radius:7px;border:1px solid #cfd9d7;padding:8px;background:#fff;selection-background-color:#007662;}
+QLineEdit:focus,QComboBox:focus,QPlainTextEdit#input:focus {border-color:#008372;}
+QComboBox QLineEdit {border:none;padding:0;}
+QPlainTextEdit#preview {font-size:17px;border:none;selection-background-color:#007662;}
+QScrollArea,QListWidget {border:none;outline:none;}
+QScrollBar:vertical {width:8px;background:transparent;}
+QScrollBar::handle:vertical {background:#cedad7;border-radius:4px;min-height:30px;}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0px;}
+QMenu {border:1px solid #dae1df;padding:5px;}
+QMenu::item {padding:7px 20px;}
+QMenu::item:selected {background:#def2ea;}
+QToolTip {background:#203832;color:white;padding:5px;}

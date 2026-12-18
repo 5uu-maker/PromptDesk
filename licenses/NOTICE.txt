@@ -1,0 +1,14 @@
+PromptDesk 3.0 — third-party components
+
+Python 3.12 (Python Software Foundation): https://www.python.org/downloads/source/
+Qt 6.8.3, PySide6 Essentials and Shiboken 6.8.3 © The Qt Company Ltd. and contributors.
+These dynamically loaded components are used under the GNU LGPL v3.0.
+Their libraries can be replaced with compatible modified libraries. Reverse engineering for debugging
+modifications to these libraries is allowed. License texts are included in this folder.
+Sources: https://download.qt.io/archive/qt/6.8/6.8.3/submodules/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.8.3
+openpyxl 3.1.5, et_xmlfile 2.0.0, defusedxml 0.7.1: see accompanying licenses.
+PyInstaller bootloader 6.17.0: GPL with bootloader exception. https://pyinstaller.org/
+Installer compiled with Inno Setup (Jordan Russell and Martijn Laan).
+These notices apply to dependencies and do not set the project's own license.
+cryptography (Apache-2.0 OR BSD), cffi, pycparser: see bundled licenses.
